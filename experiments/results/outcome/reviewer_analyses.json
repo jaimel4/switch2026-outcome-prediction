@@ -1,0 +1,240 @@
+{
+  "n_test": 2893,
+  "feature_correlation": {
+    "n_features": 17,
+    "top_correlated_pairs": [
+      {
+        "a": "conscious_f",
+        "b": "conscious_d",
+        "abs_r": 0.961
+      },
+      {
+        "a": "deficit_count",
+        "b": "deficit_severity",
+        "abs_r": 0.953
+      },
+      {
+        "a": "deficit_severity",
+        "b": "age_deficit_interaction",
+        "abs_r": 0.911
+      },
+      {
+        "a": "deficit_count",
+        "b": "age_deficit_interaction",
+        "abs_r": 0.879
+      },
+      {
+        "a": "sbp",
+        "b": "sbp_high",
+        "abs_r": 0.803
+      },
+      {
+        "a": "stype_tacs",
+        "b": "deficit_count",
+        "abs_r": 0.557
+      },
+      {
+        "a": "stype_tacs",
+        "b": "age_deficit_interaction",
+        "abs_r": 0.486
+      },
+      {
+        "a": "stype_tacs",
+        "b": "deficit_severity",
+        "abs_r": 0.48
+      },
+      {
+        "a": "stype_pacs",
+        "b": "stype_lacs",
+        "abs_r": 0.463
+      },
+      {
+        "a": "stype_tacs",
+        "b": "stype_pacs",
+        "abs_r": 0.459
+      },
+      {
+        "a": "age",
+        "b": "age_deficit_interaction",
+        "abs_r": 0.419
+      },
+      {
+        "a": "conscious_d",
+        "b": "stype_tacs",
+        "abs_r": 0.377
+      }
+    ],
+    "max_abs_correlation": 0.961,
+    "n_pairs_above_0.5": 6,
+    "n_pairs_above_0.7": 5,
+    "vif_top": {
+      "conscious_f": 120028499060369.22,
+      "conscious_d": 114963040043741.4,
+      "conscious_u": 9149442392042.62,
+      "stype_pacs": 85.58,
+      "stype_lacs": 66.45,
+      "stype_tacs": 65.91,
+      "deficit_severity": 58.75,
+      "age_deficit_interaction": 48.42
+    }
+  },
+  "grouped_importance": {
+    "ungrouped_top10": [
+      {
+        "feature": "deficit_severity",
+        "importance": 0.02559
+      },
+      {
+        "feature": "conscious_d",
+        "importance": 0.01107
+      },
+      {
+        "feature": "stype_tacs",
+        "importance": 0.01093
+      },
+      {
+        "feature": "age",
+        "importance": 0.00974
+      },
+      {
+        "feature": "stype_lacs",
+        "importance": 0.00622
+      },
+      {
+        "feature": "prior_aspirin",
+        "importance": 0.00373
+      },
+      {
+        "feature": "sbp_high",
+        "importance": 0.00116
+      },
+      {
+        "feature": "conscious_f",
+        "importance": 0.00096
+      },
+      {
+        "feature": "atrial_fib",
+        "importance": 0.00078
+      },
+      {
+        "feature": "stype_pocs",
+        "importance": -0.00026
+      }
+    ],
+    "grouped_top10": [
+      {
+        "feature": "deficit_severity",
+        "importance": 0.02559
+      },
+      {
+        "feature": "Stroke subtype (grouped)",
+        "importance": 0.01596
+      },
+      {
+        "feature": "age",
+        "importance": 0.00974
+      },
+      {
+        "feature": "prior_aspirin",
+        "importance": 0.00373
+      },
+      {
+        "feature": "sbp_high",
+        "importance": 0.00116
+      },
+      {
+        "feature": "atrial_fib",
+        "importance": 0.00078
+      },
+      {
+        "feature": "sbp",
+        "importance": -0.00072
+      },
+      {
+        "feature": "visible_infarct",
+        "importance": -0.00149
+      },
+      {
+        "feature": "Conscious level (grouped)",
+        "importance": -0.00518
+      },
+      {
+        "feature": "age_deficit_interaction",
+        "importance": -0.00781
+      }
+    ]
+  },
+  "ece_bootstrap": {
+    "Logistic Regression": {
+      "ece": 0.0983,
+      "ci_lower": 0.0836,
+      "ci_upper": 0.1144
+    },
+    "Random Forest": {
+      "ece": 0.0864,
+      "ci_lower": 0.0706,
+      "ci_upper": 0.1018
+    },
+    "Gradient Boosting (GBM)": {
+      "ece": 0.0136,
+      "ci_lower": 0.0127,
+      "ci_upper": 0.0346
+    },
+    "SVM": {
+      "ece": 0.0176,
+      "ci_lower": 0.0115,
+      "ci_upper": 0.0342
+    },
+    "gbm_vs_logreg_difference": {
+      "mean_difference": 0.0762,
+      "ci_lower": 0.0543,
+      "ci_upper": 0.0936,
+      "excludes_zero": true
+    }
+  },
+  "hyperparameters": {
+    "Logistic Regression": {
+      "best_params": {
+        "C": "10.0",
+        "class_weight": "balanced",
+        "max_iter": "1000",
+        "penalty": "l2",
+        "solver": "lbfgs"
+      },
+      "cv_auroc": 0.783,
+      "test_auroc": 0.7856
+    },
+    "Random Forest": {
+      "best_params": {
+        "class_weight": "balanced",
+        "max_depth": "10",
+        "min_samples_leaf": "4",
+        "min_samples_split": "5",
+        "n_estimators": "200"
+      },
+      "cv_auroc": 0.7814,
+      "test_auroc": 0.7839
+    },
+    "Gradient Boosting (GBM)": {
+      "best_params": {
+        "learning_rate": "0.05",
+        "max_depth": "3",
+        "n_estimators": "100",
+        "subsample": "0.8"
+      },
+      "cv_auroc": 0.7824,
+      "test_auroc": 0.7853
+    },
+    "SVM": {
+      "best_params": {
+        "C": "0.1",
+        "class_weight": "balanced",
+        "gamma": "auto",
+        "kernel": "rbf",
+        "probability": "True"
+      },
+      "cv_auroc": 0.7713,
+      "test_auroc": 0.7777
+    }
+  }
+}

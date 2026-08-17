@@ -1,0 +1,36 @@
+{
+  "model": "logistic_regression",
+  "best_params": {
+    "C": "10.0",
+    "class_weight": "balanced",
+    "max_iter": "1000",
+    "penalty": "l2",
+    "solver": "lbfgs"
+  },
+  "cv_auroc": 0.783,
+  "test_auroc": 0.7856,
+  "test_auroc_ci_lower": 0.7685,
+  "test_auroc_ci_upper": 0.8029,
+  "test_auprc": 0.8596,
+  "test_auprc_ci_lower": 0.8423,
+  "test_auprc_ci_upper": 0.8748,
+  "test_accuracy": 0.7065,
+  "test_f1": 0.7428,
+  "test_sensitivity": 0.674,
+  "test_specificity": 0.7616,
+  "confusion_matrix": [
+    [
+      818,
+      256
+    ],
+    [
+      593,
+      1226
+    ]
+  ],
+  "train_time_seconds": 2.2,
+  "n_train": 13499,
+  "n_test": 2893,
+  "train_positive_rate": 0.6287,
+  "test_positive_rate": 0.6288
+}

@@ -1,0 +1,93 @@
+{
+  "model": "logistic_regression",
+  "n_test": 300,
+  "n_features": 17,
+  "n_repeats": 5,
+  "importances": [
+    {
+      "feature": "deficit_severity",
+      "importance_mean": 0.02559470039144829,
+      "importance_std": 0.03172459139972907
+    },
+    {
+      "feature": "conscious_d",
+      "importance_mean": 0.01106594399277323,
+      "importance_std": 0.011499346874686902
+    },
+    {
+      "feature": "stype_tacs",
+      "importance_mean": 0.01093044263775964,
+      "importance_std": 0.010283212599790066
+    },
+    {
+      "feature": "age",
+      "importance_mean": 0.009741041854862987,
+      "importance_std": 0.04026227994773796
+    },
+    {
+      "feature": "stype_lacs",
+      "importance_mean": 0.006218006624510619,
+      "importance_std": 0.002790631073555642
+    },
+    {
+      "feature": "prior_aspirin",
+      "importance_mean": 0.0037338151159288513,
+      "importance_std": 0.002364560837032861
+    },
+    {
+      "feature": "sbp_high",
+      "importance_mean": 0.0011592893706714237,
+      "importance_std": 0.0009227072234896088
+    },
+    {
+      "feature": "conscious_f",
+      "importance_mean": 0.0009635651912073939,
+      "importance_std": 0.0171196288579562
+    },
+    {
+      "feature": "atrial_fib",
+      "importance_mean": 0.0007828967178560075,
+      "importance_std": 0.005205792062953534
+    },
+    {
+      "feature": "stype_pocs",
+      "importance_mean": -0.00025594700391455837,
+      "importance_std": 0.0016796392977049626
+    },
+    {
+      "feature": "sbp",
+      "importance_mean": -0.0007226738934056343,
+      "importance_std": 0.0012682589393949225
+    },
+    {
+      "feature": "stype_pacs",
+      "importance_mean": -0.0009334537789822628,
+      "importance_std": 0.00045814887246917716
+    },
+    {
+      "feature": "visible_infarct",
+      "importance_mean": -0.0014905149051491096,
+      "importance_std": 0.001042437782180891
+    },
+    {
+      "feature": "age_deficit_interaction",
+      "importance_mean": -0.007813911472448098,
+      "importance_std": 0.010435505135893001
+    },
+    {
+      "feature": "deficit_count",
+      "importance_mean": -0.00939476061427289,
+      "importance_std": 0.004456438145172254
+    },
+    {
+      "feature": "sex_male",
+      "importance_mean": -0.00965070761818736,
+      "importance_std": 0.009052649419555641
+    },
+    {
+      "feature": "conscious_u",
+      "importance_mean": -0.017208672086720923,
+      "importance_std": 0.010124511798909658
+    }
+  ]
+}

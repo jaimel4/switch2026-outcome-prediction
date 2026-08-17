@@ -1,0 +1,91 @@
+{
+  "reproduced_test_auroc": 0.7856,
+  "published_test_auroc": 0.7856,
+  "groups": {
+    "Conscious level": [
+      "conscious_f",
+      "conscious_d",
+      "conscious_u"
+    ],
+    "Stroke subtype": [
+      "stype_tacs",
+      "stype_pacs",
+      "stype_lacs",
+      "stype_pocs"
+    ]
+  },
+  "importance": [
+    {
+      "feature": "deficit_severity",
+      "importance_mean": 0.10771,
+      "importance_std": 0.00495,
+      "n_columns": 1
+    },
+    {
+      "feature": "age",
+      "importance_mean": 0.09761,
+      "importance_std": 0.00591,
+      "n_columns": 1
+    },
+    {
+      "feature": "Conscious level",
+      "importance_mean": 0.05295,
+      "importance_std": 0.00585,
+      "n_columns": 3
+    },
+    {
+      "feature": "Stroke subtype",
+      "importance_mean": 0.02265,
+      "importance_std": 0.00286,
+      "n_columns": 4
+    },
+    {
+      "feature": "age_deficit_interaction",
+      "importance_mean": 0.00445,
+      "importance_std": 0.00175,
+      "n_columns": 1
+    },
+    {
+      "feature": "sex_male",
+      "importance_mean": 0.00392,
+      "importance_std": 0.00124,
+      "n_columns": 1
+    },
+    {
+      "feature": "deficit_count",
+      "importance_mean": 0.00339,
+      "importance_std": 0.00133,
+      "n_columns": 1
+    },
+    {
+      "feature": "atrial_fib",
+      "importance_mean": 0.002,
+      "importance_std": 0.0011,
+      "n_columns": 1
+    },
+    {
+      "feature": "prior_aspirin",
+      "importance_mean": 0.00079,
+      "importance_std": 0.00064,
+      "n_columns": 1
+    },
+    {
+      "feature": "visible_infarct",
+      "importance_mean": 0.00035,
+      "importance_std": 0.00032,
+      "n_columns": 1
+    },
+    {
+      "feature": "sbp_high",
+      "importance_mean": 0.00027,
+      "importance_std": 0.00013,
+      "n_columns": 1
+    },
+    {
+      "feature": "sbp",
+      "importance_mean": -3e-05,
+      "importance_std": 0.00041,
+      "n_columns": 1
+    }
+  ]
+}

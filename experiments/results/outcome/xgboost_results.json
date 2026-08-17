@@ -1,0 +1,35 @@
+{
+  "model": "xgboost",
+  "best_params": {
+    "learning_rate": "0.05",
+    "max_depth": "3",
+    "n_estimators": "100",
+    "subsample": "0.8"
+  },
+  "cv_auroc": 0.7824,
+  "test_auroc": 0.7853,
+  "test_auroc_ci_lower": 0.7682,
+  "test_auroc_ci_upper": 0.8028,
+  "test_auprc": 0.8612,
+  "test_auprc_ci_lower": 0.8455,
+  "test_auprc_ci_upper": 0.8756,
+  "test_accuracy": 0.7262,
+  "test_f1": 0.7907,
+  "test_sensitivity": 0.8224,
+  "test_specificity": 0.5633,
+  "confusion_matrix": [
+    [
+      605,
+      469
+    ],
+    [
+      323,
+      1496
+    ]
+  ],
+  "train_time_seconds": 103.6,
+  "n_train": 13499,
+  "n_test": 2893,
+  "train_positive_rate": 0.6287,
+  "test_positive_rate": 0.6288
+}
