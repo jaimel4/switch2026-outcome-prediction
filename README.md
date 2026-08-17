@@ -3,7 +3,7 @@
 Code accompanying the paper:
 
 > **Machine Learning for Stroke Outcome Prediction: Comparing Tabular Models to Clinical Scores on IST.**
-> Jaime Leigh Kruger. SWITCH+ 2026 (MICCAI 2026 Satellite Event), Strasbourg.
+> Jaime L. Kruger and Mkhuseli Ngxande. SWITCH+ 2026 (MICCAI 2026 Satellite Event), Strasbourg.
 
 Four tabular models (logistic regression, random forest, SVM, gradient boosting) are trained on the
 International Stroke Trial to predict death or dependence at six months, and compared against
@@ -65,7 +65,7 @@ The paper reports the grouped results.
 ```bibtex
 @inproceedings{Kruger2026Outcome,
   title     = {Machine Learning for Stroke Outcome Prediction: Comparing Tabular Models to Clinical Scores on IST},
-  author    = {Kruger, Jaime Leigh},
+  author    = {Kruger, Jaime L. and Ngxande, Mkhuseli},
   booktitle = {SWITCH+ 2026 (MICCAI 2026 Satellite Events)},
   year      = {2026}
 }
